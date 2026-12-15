@@ -27,19 +27,10 @@ Tp2/
 
 ## Synchronization GitHub ↔ Google Colab
 
-1. **Créer un dépôt sur GitHub** (ex. `nlp-lab2-word2vec`), puis pousser ce projet :
-   ```bash
-   git remote add origin https://github.com/<VOTRE_USERNAME>/<VOTRE_REPO>.git
-   git branch -M main
-   git push -u origin main
-   ```
-2. **Ouvrir dans Google Colab** :
-   - Allez sur [colab.research.google.com](https://colab.research.google.com/)
-   - Onglet **GitHub** → collez l'URL de votre dépôt → sélectionnez `NLP_Lab2_Word2Vec.ipynb`
-   - Ou ouvrez directement :
-     `https://colab.research.google.com/github/<VOTRE_USERNAME>/<VOTRE_REPO>/blob/main/NLP_Lab2_Word2Vec.ipynb`
-3. **Mettre à jour `GITHUB_REPO_URL`** dans la première cellule de code du notebook avec l'URL de votre dépôt GitHub pour que Colab clone le package `HALIMI_Mohamed_Salah_Eddine/` et le dataset `data/quran-simple.txt`.
-4. **Sauvegarder vos modifications depuis Colab vers GitHub** : `File → Save a copy in GitHub`.
+1. **Dépôt GitHub** : `https://github.com/salaheddinehalimisiad-coder/nlp-lab2-word2vec`
+2. **Ouvrir directement dans Google Colab** :
+   - [Ouvrir `NLP_Lab2_Word2Vec.ipynb` dans Google Colab](https://colab.research.google.com/github/salaheddinehalimisiad-coder/nlp-lab2-word2vec/blob/main/NLP_Lab2_Word2Vec.ipynb)
+3. **Sauvegarder vos modifications depuis Colab vers GitHub** : `File → Save a copy in GitHub`.
 
 ---
 
